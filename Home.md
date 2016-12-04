@@ -5,3 +5,5 @@ Welcome to the BaiduCloudSupport wiki!<br>
 主程序需要.NET4.6环境。如未安装将无法执行程序。
 
 ##各功能说明
+
+* [账号登录](https://github.com/gy12346123/BaiduCloudSupport/wiki/Login)
