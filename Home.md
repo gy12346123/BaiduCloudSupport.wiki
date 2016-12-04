@@ -7,3 +7,4 @@ Welcome to the BaiduCloudSupport wiki!<br>
 ##各功能说明
 
 * [账号登录](https://github.com/gy12346123/BaiduCloudSupport/wiki/Login)
+* [文件列表](https://github.com/gy12346123/BaiduCloudSupport/wiki/FileList)
