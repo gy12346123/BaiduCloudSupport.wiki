@@ -1,6 +1,6 @@
 ## 各设置参数说明
 参数列表如下：
-* [MainLanguage](#MainLanguage)
+* [MainLanguage](#mainlanguage)
 * [Baidu_client_id](#2)
 * [Baidu_redirect_uri](#3)
 * [Baidu_Access_Token](#4)
@@ -16,5 +16,5 @@
 * [Baidu_Quota_Used](#14)
 * [DownloadPath](#15)
 * [DownloadSegment](#16)
-<h2 id="MainLanguage">MainLanguage</h2>
+<h2 id="mainlanguage">MainLanguage</h2>
 支持中文及英文，参数为:zh, en
