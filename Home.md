@@ -8,3 +8,4 @@ Welcome to the BaiduCloudSupport wiki!<br>
 
 * [账号登录](https://github.com/gy12346123/BaiduCloudSupport/wiki/Login)
 * [文件列表](https://github.com/gy12346123/BaiduCloudSupport/wiki/FileList)
+* [下载列表](https://github.com/gy12346123/BaiduCloudSupport/wiki/DownloadList)
