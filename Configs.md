@@ -1,0 +1,19 @@
+## 各设置参数说明
+参数列表如下：
+* [MainLanguage](#MainLanguage)
+* [Baidu_client_id](#2)
+* [Baidu_redirect_uri](#3)
+* [Baidu_Access_Token](#4)
+* [Baidu_Expires_In](#5)
+* [Baidu_Session_Secret](#6)
+* [Baidu_Session_Key](#7)
+* [Baidu_Scope](#8)
+* [Baidu_uid](#9)
+* [Baidu_uname](#10)
+* [Baidu_portrait](#11)
+* [UserPortraitFilePath](#12)
+* [Baidu_Quota_Total](#13)
+* [Baidu_Quota_Used](#14)
+* [DownloadPath](#15)
+* [DownloadSegment](#16)
+<h2 id="MainLanguage">MainLanguage</h2>
