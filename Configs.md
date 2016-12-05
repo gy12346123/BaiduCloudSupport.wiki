@@ -17,3 +17,4 @@
 * [DownloadPath](#15)
 * [DownloadSegment](#16)
 <h2 id="MainLanguage">MainLanguage</h2>
+支持中文及英文，参数为:zh, en
